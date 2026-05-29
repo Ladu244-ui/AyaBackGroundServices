@@ -233,12 +233,6 @@ The server runs automated background jobs:
 
 
 
-### Deployment Platforms
-
-This service can be deployed on:
-
-- **Railway**: Automatic deployment from Git
-- **Render**: Web Service with Node.js environment
 
 
 ## Development
